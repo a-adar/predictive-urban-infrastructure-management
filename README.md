@@ -502,7 +502,7 @@ During Week 9, the project was extended with a hierarchical reinforcement learni
   - hierarchical training reward curve
 - Generated a comparison summary against baseline and previous RL controllers
 
-This has underperformed because not enough simulations were run for training. Maybe if I had more time I could have managed.
+This has underperformed because not enough simulations were run for training.
 
 
 ### How to Run the Project
@@ -529,5 +529,4 @@ streamlit run src/dashboard/app.py
 
 ## Author
 
-Adnan
 
